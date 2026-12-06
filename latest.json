@@ -1,59 +1,59 @@
 {
-  "updatedAt": "2026-12-06 08:27",
+  "updatedAt": "2026-12-06 13:08",
   "categories": [
     {
       "name": "경제",
       "cls": "eco",
       "items": [
         {
-          "keyword": "개미들",
-          "headline": "개미들 반등에 환호할 때…공매도 잔고는 더 쌓였다",
-          "url": "https://n.news.naver.com/mnews/article/215/0001275138?sid=101"
-        },
-        {
-          "keyword": "국민배당",
-          "headline": "전국민에 돈 풀면 내수 살아날까…과거 지원금 효과 보니[국민배당 논쟁②]",
-          "url": "https://n.news.naver.com/mnews/article/003/0014365658?sid=101"
-        },
-        {
-          "keyword": "코스피",
-          "headline": "배당에 자사주 소각까지…'주주환원 빅뱅' 오나[갈림길 선 코스피②]",
-          "url": "https://n.news.naver.com/mnews/article/003/0014365664?sid=101"
-        },
-        {
-          "keyword": "청약",
-          "headline": "이번주 공모주 청약, 마더스제약·다비오 등 4개사",
-          "url": "https://n.news.naver.com/mnews/article/119/0003163016?sid=101"
-        },
-        {
-          "keyword": "비트코인",
-          "headline": "비트코인 한 달 새 반 토막…4만 달러 위협",
-          "url": "https://n.news.naver.com/mnews/article/005/0001889429?sid=101"
-        },
-        {
-          "keyword": "대박",
-          "headline": "“반도체 대박 났는데, 나도 용돈”… 1인당 15만원? ‘국민배당’ 가능할까",
-          "url": "https://n.news.naver.com/mnews/article/021/0002837904?sid=101"
-        },
-        {
-          "keyword": "직접",
-          "headline": "성시경 비빔밥 100만개 팔리더니…최자는 해장 버거 직접 만들었다",
-          "url": "https://n.news.naver.com/mnews/article/022/0004180757?sid=101"
+          "keyword": "AI",
+          "headline": "충남AI플랫폼 출범…민간 주도 AI 생태계 구축 속도",
+          "url": "https://n.news.naver.com/mnews/article/015/0005362404?sid=101"
         },
         {
           "keyword": "만에",
-          "headline": "김동현이 100억 주고 산 압구정 집, 3주 만에 12억 '뚝'…무슨 일[누구집]",
-          "url": "https://n.news.naver.com/mnews/article/018/0006420739?sid=101"
+          "headline": "120년 만에 바뀌는 구미 철도 지도…5산단~신공항 직결 추진",
+          "url": "https://n.news.naver.com/mnews/article/088/0001044180?sid=101"
         },
         {
-          "keyword": "AI",
-          "headline": "삼성, AI 데이터센터 '냉각' 승부수…모덱서스 인수 막바지",
-          "url": "https://n.news.naver.com/mnews/article/018/0006420616?sid=101"
+          "keyword": "확대",
+          "headline": "매장 판매 확대…수익화 모색하는 中 로봇기업들",
+          "url": "https://n.news.naver.com/mnews/article/008/0005451180?sid=101"
         },
         {
-          "keyword": "한파",
-          "headline": "[공모주달력]공모시장 한파에도 마더스제약 등 4곳 청약",
-          "url": "https://n.news.naver.com/mnews/article/648/0000053297?sid=101"
+          "keyword": "확산",
+          "headline": "비트코인 4만달러선까지 급락…양자컴퓨터發 보안 공포 확산",
+          "url": "https://n.news.naver.com/mnews/article/030/0003493698?sid=101"
+        },
+        {
+          "keyword": "지원",
+          "headline": "G마켓 “중소셀러 지원 온라인박람회 누적거래액 1조원 돌파”",
+          "url": "https://n.news.naver.com/mnews/article/029/0003062973?sid=101"
+        },
+        {
+          "keyword": "5년",
+          "headline": "한-메르코수르 무역협정 협상 5년 만에 재개…남미 시장 공략 본격화",
+          "url": "https://n.news.naver.com/mnews/article/014/0005614809?sid=101"
+        },
+        {
+          "keyword": "대상",
+          "headline": "롯데, 한일 대학생·대학원생 대상 첫 공동 디자인 공모전",
+          "url": "https://n.news.naver.com/mnews/article/001/0016482648?sid=101"
+        },
+        {
+          "keyword": "구축",
+          "headline": "KODA, 한국은행 외환전산망 연동 인프라 자체 구축",
+          "url": "https://n.news.naver.com/mnews/article/016/0002733115?sid=101"
+        },
+        {
+          "keyword": "시대",
+          "headline": "\"빚내서 집 사는 시대 달라진다\"…이현훈 대표가 경고한 부동산의 미래",
+          "url": "https://n.news.naver.com/mnews/article/003/0014366028?sid=101"
+        },
+        {
+          "keyword": "투자자",
+          "headline": "해외 투자자 20여 곳 한자리에…중기부, K벤처 투자 유치 지원",
+          "url": "https://n.news.naver.com/mnews/article/366/0001209696?sid=101"
         }
       ]
     },
@@ -62,54 +62,54 @@
       "cls": "society",
       "items": [
         {
-          "keyword": "AI",
-          "headline": "AI가 뚫은 수능…1억원 포상보다 시급한 '교육 변혁'",
-          "url": "https://n.news.naver.com/mnews/article/586/0000143711?sid=102"
+          "keyword": "피해",
+          "headline": "경북 포항에 이례적인 겨울비…도로 침수·낙석 피해 잇따라",
+          "url": "https://n.news.naver.com/mnews/article/088/0001044181?sid=102"
         },
         {
-          "keyword": "서울시",
-          "headline": "“AI가 이해하는 행정 데이터” 서울시, 지자체 최초 표준사전 제정",
-          "url": "https://n.news.naver.com/mnews/article/016/0002733049?sid=102"
-        },
-        {
-          "keyword": "화재",
-          "headline": "하루 772회 벼락…전남광주서 낙뢰 추정 화재 잇따라",
-          "url": "https://n.news.naver.com/mnews/article/003/0014365683?sid=102"
-        },
-        {
-          "keyword": "낙뢰",
-          "headline": "전남광주 하루 낙뢰 772회 '번쩍'…광주·곡성서 화재 잇따라",
-          "url": "https://n.news.naver.com/mnews/article/421/0009328810?sid=102"
-        },
-        {
-          "keyword": "12월",
-          "headline": "12월에도 \"냉면 있어요?\"…'계절 실종' 달라진 풍경",
-          "url": "https://n.news.naver.com/mnews/article/055/0001408380?sid=102"
-        },
-        {
-          "keyword": "최고",
-          "headline": "겨울 호우에 '어리둥절'...12월 최고 일강우 기록도",
-          "url": "https://n.news.naver.com/mnews/article/052/0002442668?sid=102"
-        },
-        {
-          "keyword": "호우",
-          "headline": "겨울 호우 속 남부 지방 우박도 쏟아져 [제보영상]",
-          "url": "https://n.news.naver.com/mnews/article/052/0002442667?sid=102"
-        },
-        {
-          "keyword": "부상",
-          "headline": "김제 서해안고속도로서 4중 추돌…4명 부상·한때 통제",
-          "url": "https://n.news.naver.com/mnews/article/003/0014365677?sid=102"
-        },
-        {
-          "keyword": "이상",
-          "headline": "\"취업난 탓에\"…‘삼수 이상’ 신입생, 10년 새 80%↑",
-          "url": "https://n.news.naver.com/mnews/article/018/0006420743?sid=102"
+          "keyword": "장동혁",
+          "headline": "피켓 든 장동혁 대표",
+          "url": "https://n.news.naver.com/mnews/article/421/0009329097?sid=102"
         },
         {
           "keyword": "겨울",
-          "headline": "캠핑카 고립·주택 침수…겨울 폭우에 대구·경북 피해 속출(종합)",
-          "url": "https://n.news.naver.com/mnews/article/421/0009328805?sid=102"
+          "headline": "충청권 이례적인 겨울 호우...여객선 일부 항로 통제",
+          "url": "https://n.news.naver.com/mnews/article/052/0002442737?sid=102"
+        },
+        {
+          "keyword": "여성",
+          "headline": "제천서 남자친구 흉기 살해한 30대 여성 검거",
+          "url": "https://n.news.naver.com/mnews/article/422/0000933506?sid=102"
+        },
+        {
+          "keyword": "30대",
+          "headline": "제천서 접근금지 명령 어기고 전 연인 찾아간 30대 구속",
+          "url": "https://n.news.naver.com/mnews/article/656/0000194627?sid=102"
+        },
+        {
+          "keyword": "크리스마스",
+          "headline": "미리 크리스마스",
+          "url": "https://n.news.naver.com/mnews/article/001/0016482664?sid=102"
+        },
+        {
+          "keyword": "20대",
+          "headline": "여행 중 시비붙어 귀국 비행기서 폭행…20대 여성 실형",
+          "url": "https://n.news.naver.com/mnews/article/119/0003163074?sid=102"
+        },
+        {
+          "keyword": "지하철",
+          "headline": "뉴욕 지하철 ‘10대 집단폭행’...동양인 남성 숨져",
+          "url": "https://n.news.naver.com/mnews/article/021/0002837870?sid=102"
+        },
+        {
+          "keyword": "부산",
+          "headline": "강풍경보 부산, 간판 추락 행인 1명 다쳐…오륙도 초속 31.6m",
+          "url": "https://n.news.naver.com/mnews/article/003/0014365679?sid=102"
+        },
+        {
+          "keyword": "운전자",
+          "headline": "제주 애조로서 트럭에 치인 10대 자전거 운전자 심정지",
+          "url": "https://n.news.naver.com/mnews/article/421/0009329094?sid=102"
         }
       ]
     },
@@ -119,53 +119,53 @@
       "items": [
         {
           "keyword": "AI",
-          "headline": "베트남·사우디로 향하는 네이버클라우드의 AI 인프라 전략",
-          "url": "https://n.news.naver.com/mnews/article/293/0000094332?sid=105"
+          "headline": "비개발자 공무원, 오픈소스 AI 메인테이너 선정",
+          "url": "https://n.news.naver.com/mnews/article/092/0002448439?sid=105"
         },
         {
-          "keyword": "암호",
-          "headline": "양자컴퓨터 막으려 만든 암호, AI가 공략법 찾았다…'암호민첩성' 부상",
-          "url": "https://n.news.naver.com/mnews/article/421/0009328804?sid=105"
+          "keyword": "KISA",
+          "headline": "KISA, 내년 중소기업에 AI 기반 보안 서비스 보급 추진",
+          "url": "https://n.news.naver.com/mnews/article/366/0001209695?sid=105"
         },
         {
-          "keyword": "앤트로픽",
-          "headline": "오픈AI·앤트로픽 \"인터넷암호 약점발견…내년상반기 체계 전환\"",
-          "url": "https://n.news.naver.com/mnews/article/001/0016482354?sid=105"
+          "keyword": "에탄올",
+          "headline": "KIST, 에탄올 생산 효율 1.9배↑ 구리촉매 개발",
+          "url": "https://n.news.naver.com/mnews/article/030/0003493683?sid=105"
         },
         {
-          "keyword": "전환",
-          "headline": "삼성전자 전삼노 노조, 반도체 성과급 지급 제동…DX 위주 전환",
-          "url": "https://n.news.naver.com/mnews/article/001/0016482324?sid=105"
+          "keyword": "행안부",
+          "headline": "행안부·세계은행, 개도국 위한 'AI 부트캠프' 개최",
+          "url": "https://n.news.naver.com/mnews/article/001/0016482617?sid=105"
         },
         {
-          "keyword": "로봇",
-          "headline": "中 주하이 에어쇼 내일 개막…군용 로봇 등 무인 전력 과시",
-          "url": "https://n.news.naver.com/mnews/article/001/0016482314?sid=105"
+          "keyword": "구축",
+          "headline": "KISA, 지역 중소기업 보안 지원 강화…\"전국 안전망 구축\"",
+          "url": "https://n.news.naver.com/mnews/article/277/0005852488?sid=105"
         },
         {
-          "keyword": "메모리",
-          "headline": "AI 메모리로 쏠리는 삼성·SK…구형 D램 파고드는 중국",
-          "url": "https://n.news.naver.com/mnews/article/001/0016482337?sid=105"
+          "keyword": "위험",
+          "headline": "한반도 덮친 ‘고온·건조·강풍’…대형산불 위험 10배 커졌다",
+          "url": "https://n.news.naver.com/mnews/article/016/0002733105?sid=105"
         },
         {
-          "keyword": "삼성",
-          "headline": "얼리고, 접고, 물에 담가도 ‘멀쩡’…삼성 폴더블폰 얼마나 버티나 봤더니",
-          "url": "https://n.news.naver.com/mnews/article/029/0003062890?sid=105"
+          "keyword": "개최",
+          "headline": "중기부, ‘K-벤처 인베스트먼트 커넥트 2026’ 개최",
+          "url": "https://n.news.naver.com/mnews/article/029/0003062969?sid=105"
         },
         {
-          "keyword": "구글",
-          "headline": "고장 난 GPU, AI가 먼저 원인 찾는다⋯구글, 서버 수리시간 18% 단축",
-          "url": "https://n.news.naver.com/mnews/article/031/0001081505?sid=105"
+          "keyword": "경북",
+          "headline": "지난해 경북 큰 산불 부른 '고온·건조 강풍', 발생 가능성 10배↑",
+          "url": "https://n.news.naver.com/mnews/article/030/0003493687?sid=105"
         },
         {
-          "keyword": "교체",
-          "headline": "수명 다한 위성 바꾼다...유텔샛, 원웹 교체 위성 첫 발사",
-          "url": "https://n.news.naver.com/mnews/article/092/0002448420?sid=105"
+          "keyword": "10배",
+          "headline": "사상 최악의 ‘경북 대형산불’, 언제든 다시 찾아온다…3월 발생 ‘10배’ 높아져",
+          "url": "https://n.news.naver.com/mnews/article/029/0003062968?sid=105"
         },
         {
-          "keyword": "위협",
-          "headline": "AI가 찾아낸 기존 암호체계 약점…오픈AI·앤트로픽 \"대중 위협 없어\"",
-          "url": "https://n.news.naver.com/mnews/article/015/0005362371?sid=105"
+          "keyword": "상반기",
+          "headline": "고조되는 암호체계 위협…오픈AI·앤스로픽 “차세대 암호 전환 내년 상반기로 앞당겨”",
+          "url": "https://n.news.naver.com/mnews/article/023/0004013694?sid=105"
         }
       ]
     },
@@ -174,54 +174,54 @@
       "cls": "life",
       "items": [
         {
-          "keyword": "이호재",
-          "headline": "전날까지 무대 지켰다…원로배우 이호재 별세",
-          "url": "https://n.news.naver.com/mnews/article/020/0003767651?sid=103"
+          "keyword": "겨울비",
+          "headline": "겨울비 내리는 스키장",
+          "url": "https://n.news.naver.com/mnews/article/001/0016482650?sid=103"
         },
         {
-          "keyword": "날씨",
-          "headline": "[날씨] 오늘 남부지방 중심으로 많은 비",
-          "url": "https://n.news.naver.com/mnews/article/052/0002442665?sid=103"
+          "keyword": "전국",
+          "headline": "[날씨] 전국 흐리고 비…시속 70㎞ 강풍 주의해야",
+          "url": "https://n.news.naver.com/mnews/article/437/0000524170?sid=103"
         },
         {
-          "keyword": "겨울",
-          "headline": "‘겨울 장대비’ 내리는 일요일…시속 70㎞ 강풍 주의",
-          "url": "https://n.news.naver.com/mnews/article/005/0001889433?sid=103"
+          "keyword": "남부",
+          "headline": "오후 남부 많은 비, 중부도 밤부터 비 시작",
+          "url": "https://n.news.naver.com/mnews/article/052/0002442738?sid=103"
         },
         {
           "keyword": "최대",
-          "headline": "대구 12월 하루 강수량 69년 만에 최대…경북도 신기록 속출",
-          "url": "https://n.news.naver.com/mnews/article/421/0009328790?sid=103"
+          "headline": "12월 일강수량 최대 경신…오늘 남부 중심 비",
+          "url": "https://n.news.naver.com/mnews/article/422/0000933508?sid=103"
         },
         {
-          "keyword": "현대차",
-          "headline": "현대차, 미국서 또 일냈다…'7만대 판매' 신기록 예고한 車",
-          "url": "https://n.news.naver.com/mnews/article/015/0005362362?sid=103"
+          "keyword": "이호재",
+          "headline": "마지막까지 무대 위에서…이호재 별세에 \"존경\" 추모 물결",
+          "url": "https://n.news.naver.com/mnews/article/215/0001275165?sid=103"
+        },
+        {
+          "keyword": "공연",
+          "headline": "어른아이를 위한 음악힐링극, ‘걸음이 느린 아이’ 공연",
+          "url": "https://n.news.naver.com/mnews/article/087/0001235719?sid=103"
+        },
+        {
+          "keyword": "12월",
+          "headline": "[부산일보 오늘의 운세]12월 7일(음 10월 29일)",
+          "url": "https://n.news.naver.com/mnews/article/082/0001410516?sid=103"
+        },
+        {
+          "keyword": "비결",
+          "headline": "조이, 군살 없는 몸매 비결… “아침에 세 가지 음식 먹는다”",
+          "url": "https://n.news.naver.com/mnews/article/346/0000119970?sid=103"
         },
         {
           "keyword": "만에",
-          "headline": "\"4년 만에 판매량 7배로 뛰었다\"…美서 질주한 현대차 SUV",
-          "url": "https://n.news.naver.com/mnews/article/215/0001275139?sid=103"
+          "headline": "“옆구리 살 싹 사라졌다”⋯이현이, 3주 만에 11자 복근 만든 비결은?",
+          "url": "https://n.news.naver.com/mnews/article/296/0000108243?sid=103"
         },
         {
-          "keyword": "건강",
-          "headline": "“햄버거가 최애”…100세 현역 테너 홍운표, 건강 비결 보니",
-          "url": "https://n.news.naver.com/mnews/article/296/0000108237?sid=103"
-        },
-        {
-          "keyword": "현역",
-          "headline": "‘미스터 션샤인’ 그 선비, ‘국가부도의 날’ 그 대통령…‘영원한 현역’ 이호재 별세",
-          "url": "https://n.news.naver.com/mnews/article/081/0003706268?sid=103"
-        },
-        {
-          "keyword": "AI",
-          "headline": "영화가 먼저 상상한 AI 시대…인간의 미래를 묻다",
-          "url": "https://n.news.naver.com/mnews/article/666/0000135281?sid=103"
-        },
-        {
-          "keyword": "시대",
-          "headline": "체크인 없이 아트인…미술 감상하러 호텔 가는 시대",
-          "url": "https://n.news.naver.com/mnews/article/028/0002835536?sid=103"
+          "keyword": "대상",
+          "headline": "롯데, 한·일 대학생 대상 디자인 공모전 개최",
+          "url": "https://n.news.naver.com/mnews/article/117/0004130944?sid=103"
         }
       ]
     },
@@ -230,29 +230,29 @@
       "cls": "world",
       "items": [
         {
-          "keyword": "총살형",
-          "headline": "2차 세계대전 이후 처음…두건 씌우고 총살형",
-          "url": "https://n.news.naver.com/mnews/article/055/0001408382?sid=104"
-        },
-        {
-          "keyword": "트럼프",
-          "headline": "트럼프, 군인 13명 동원해 81년 만의 총살형 집행",
-          "url": "https://n.news.naver.com/mnews/article/023/0004013671?sid=104"
-        },
-        {
           "keyword": "Hockey",
-          "headline": "Capitals Flames Hockey",
-          "url": "https://n.news.naver.com/mnews/article/077/0007259424?sid=104"
+          "headline": "Mammoth Kings Hockey",
+          "url": "https://n.news.naver.com/mnews/article/077/0007259565?sid=104"
         },
         {
-          "keyword": "Basketball",
-          "headline": "Stetson Miami Basketball",
-          "url": "https://n.news.naver.com/mnews/article/077/0007259414?sid=104"
+          "keyword": "젠슨",
+          "headline": "“백악관, 젠슨 황 CEO에 ‘발언 지침’ 제공”",
+          "url": "https://n.news.naver.com/mnews/article/056/0012307673?sid=104"
         },
         {
-          "keyword": "USA",
-          "headline": "epaselect USA DANCE",
-          "url": "https://n.news.naver.com/mnews/article/091/0010387068?sid=104"
+          "keyword": "호르무즈서",
+          "headline": "美공군 F-16 호르무즈서 추락…이란 \"아군 오인사격\" 주장(종합)",
+          "url": "https://n.news.naver.com/mnews/article/421/0009328588?sid=104"
+        },
+        {
+          "keyword": "여성",
+          "headline": "국어 6점·수학 13점…8세 딸 홈스쿨링 고집한 中여성 친권 박탈",
+          "url": "https://n.news.naver.com/mnews/article/020/0003767668?sid=104"
+        },
+        {
+          "keyword": "발사",
+          "headline": "중국-필리핀, 남중국해서 해상 충돌…中, 물대포 발사",
+          "url": "https://n.news.naver.com/mnews/article/277/0005852500?sid=104"
         }
       ]
     },
@@ -261,14 +261,29 @@
       "cls": "game",
       "items": [
         {
-          "keyword": "AGF",
-          "headline": "[AGF]호외요 호외...엔씨 '아스오라' 시연 대기 4시간 기록",
-          "url": "https://n.news.naver.com/mnews/article/236/0000258438"
+          "keyword": "파레이돌리아",
+          "headline": "넥슨, 서브컬처 라인업 넓힌다...아주르 프로밀리아에 파레이돌리아",
+          "url": "https://n.news.naver.com/mnews/article/092/0002448426"
         },
         {
           "keyword": "게임",
           "headline": "SOOP, 스트리머 IP로 게임 개발 ‘속도’",
           "url": "https://n.news.naver.com/mnews/article/011/0004689744"
+        },
+        {
+          "keyword": "글로벌",
+          "headline": "펄어비스 '붉은사막', PS 파트너 어워드 3관왕…글로벌 흥행 재확인",
+          "url": "https://n.news.naver.com/mnews/article/076/0004472595"
+        },
+        {
+          "keyword": "엔씨",
+          "headline": "AGF 2026 2일차…메인스폰서 엔씨 부스 최대 '4시간' 대기열",
+          "url": "https://n.news.naver.com/mnews/article/031/0001081476"
+        },
+        {
+          "keyword": "부스",
+          "headline": "[AGF]시연부터 개발진 소통까지 아우른 넥슨 '파레이돌리아' 부스",
+          "url": "https://n.news.naver.com/mnews/article/236/0000258442"
         }
       ]
     }
