@@ -1,59 +1,59 @@
 {
-  "updatedAt": "2026-12-13 11:17",
+  "updatedAt": "2026-12-14 01:16",
   "categories": [
     {
       "name": "경제",
       "cls": "eco",
       "items": [
         {
-          "keyword": "최고",
-          "headline": "노원 하계 한신동성, 최고 41층·958가구로 재건축",
-          "url": "https://n.news.naver.com/mnews/article/008/0005454538?sid=101"
-        },
-        {
-          "keyword": "기업",
-          "headline": "매출 62조 늘었는데 고용은 제자리… 부산 기업 성장의 그늘",
-          "url": "https://n.news.naver.com/mnews/article/005/0001890852?sid=101"
-        },
-        {
           "keyword": "AI",
-          "headline": "中 내년 일자리·소득 방점…고용 위협하는 AI 굴기의 역설",
-          "url": "https://n.news.naver.com/mnews/article/018/0006424487?sid=101"
+          "headline": "[DBR/알립니다]비즈니스·AI 교육을 한 번에",
+          "url": "https://n.news.naver.com/mnews/article/020/0003769427?sid=101"
         },
         {
-          "keyword": "서울",
-          "headline": "서울 쌍문5구역, 방학천 품은 수변 감성 주거단지로",
-          "url": "https://n.news.naver.com/mnews/article/277/0005855572?sid=101"
+          "keyword": "은행",
+          "headline": "은행에 집 맡기고 평생 연금… 자녀에 물려준 돈 굴려주기도",
+          "url": "https://n.news.naver.com/mnews/article/023/0004015122?sid=101"
         },
         {
-          "keyword": "투자계획",
-          "headline": "대기업 3곳 중 2곳 내년 투자계획 못 짰다…\"조사 이래 최대\"",
-          "url": "https://n.news.naver.com/mnews/article/018/0006424479?sid=101"
+          "keyword": "DBR",
+          "headline": "[DBR]댄스 챌린지 참여 늦었다면 살짝 비튼 안무가 효과적",
+          "url": "https://n.news.naver.com/mnews/article/020/0003769424?sid=101"
         },
         {
-          "keyword": "상승",
-          "headline": "10주만에 첫 상승, 여전한 3대 악재 [이정훈의 코인 위클리뷰]",
-          "url": "https://n.news.naver.com/mnews/article/018/0006424484?sid=101"
+          "keyword": "내달",
+          "headline": "사람처럼 표정 바꾸는 ‘로봇 얼굴’… LGD, 내달 CES 첫 공개",
+          "url": "https://n.news.naver.com/mnews/article/020/0003769420?sid=101"
         },
         {
-          "keyword": "SK하이닉스",
-          "headline": "SK하이닉스, 2년 연속 GSA 우수 아태 반도체 기업상 수상",
-          "url": "https://n.news.naver.com/mnews/article/008/0005454536?sid=101"
+          "keyword": "거래",
+          "headline": "서울 아파트 ‘상승 거래’ 5개월째 줄어",
+          "url": "https://n.news.naver.com/mnews/article/023/0004015118?sid=101"
         },
         {
-          "keyword": "연속",
-          "headline": "서울 일반고 4년제 대학 진학률 45.2%…5년 연속 전국 최하위",
-          "url": "https://n.news.naver.com/mnews/article/277/0005855570?sid=101"
+          "keyword": "넘는",
+          "headline": "서울 빌라 거래, 30년 넘는 노후 비율 23%로 늘어",
+          "url": "https://n.news.naver.com/mnews/article/023/0004015119?sid=101"
         },
         {
-          "keyword": "달러",
-          "headline": "\"달러와 S&P500이면 충분\"…복잡한 노후 투자 단순하게 하는 법",
-          "url": "https://n.news.naver.com/mnews/article/003/0014380009?sid=101"
+          "keyword": "세계",
+          "headline": "기술로 승부수… 고압 LNG 기화기 세계 1위",
+          "url": "https://n.news.naver.com/mnews/article/023/0004015115?sid=101"
         },
         {
-          "keyword": "진출",
-          "headline": "코트라, 중국 서비스산업 진출 전략 담은 보고서 발간",
-          "url": "https://n.news.naver.com/mnews/article/018/0006424483?sid=101"
+          "keyword": "LNG",
+          "headline": "기후부, 2년 만에 LNG 열병합발전소 1.3GW 신규 입찰 재개",
+          "url": "https://n.news.naver.com/mnews/article/023/0004015105?sid=101"
+        },
+        {
+          "keyword": "금값",
+          "headline": "올해 국내 금값 20%대 하락",
+          "url": "https://n.news.naver.com/mnews/article/023/0004015112?sid=101"
+        },
+        {
+          "keyword": "국내",
+          "headline": "이자이익 48조 넘긴 국내 은행, 분담금 구조 개편 목소리 나와",
+          "url": "https://n.news.naver.com/mnews/article/005/0001890973?sid=101"
         }
       ]
     },
@@ -62,54 +62,54 @@
       "cls": "society",
       "items": [
         {
-          "keyword": "서울시",
-          "headline": "서울시, 수도사업 운영·관리 평가 최우수 기관 선정",
-          "url": "https://n.news.naver.com/mnews/article/001/0016495899?sid=102"
+          "keyword": "동정",
+          "headline": "[동정]심재국평창군수",
+          "url": "https://n.news.naver.com/mnews/article/087/0001237616?sid=102"
         },
         {
-          "keyword": "탄핵",
-          "headline": "오세훈 \"조희대 탄핵은 사실상 내란…헌법정신 유린\"",
-          "url": "https://n.news.naver.com/mnews/article/008/0005454545?sid=102"
+          "keyword": "강원",
+          "headline": "[오늘의 주요일정]강원(12월14일 월요일)",
+          "url": "https://n.news.naver.com/mnews/article/003/0014380643?sid=102"
         },
         {
-          "keyword": "오세훈",
-          "headline": "오세훈, 한준호 겨냥 \"능력 부족할수록 충성심 더 강해\"",
-          "url": "https://n.news.naver.com/mnews/article/003/0014380016?sid=102"
+          "keyword": "숨지게",
+          "headline": "경북 안동서 아내 둔기로 때려 숨지게 한 40대…현장서 체포",
+          "url": "https://n.news.naver.com/mnews/article/025/0003572214?sid=102"
         },
         {
-          "keyword": "운전석",
-          "headline": "운전석 비운 자율주행택시, 15일부터 상암 달린다",
-          "url": "https://n.news.naver.com/mnews/article/011/0004692222?sid=102"
+          "keyword": "시국선언",
+          "headline": "[사진] 대학 절반이 조희대 탄핵규탄 시국선언",
+          "url": "https://n.news.naver.com/mnews/article/025/0003572215?sid=102"
         },
         {
-          "keyword": "대법원장",
-          "headline": "대구과학고 총학생회, 고교 단위 첫 대법원장 탄핵 관련 시국선언",
-          "url": "https://n.news.naver.com/mnews/article/056/0012312043?sid=102"
+          "keyword": "징역",
+          "headline": "남친 폭행 피하려다 추락사…가해 30대男에 징역 7년",
+          "url": "https://n.news.naver.com/mnews/article/020/0003769317?sid=102"
         },
         {
-          "keyword": "운행",
-          "headline": "‘운전석 비운 자율주행택시’ 마포 상암서 운행한다",
-          "url": "https://n.news.naver.com/mnews/article/018/0006424485?sid=102"
+          "keyword": "3명",
+          "headline": "직장인 3명 중 1명 “1년 내 구조조정 될수도”",
+          "url": "https://n.news.naver.com/mnews/article/023/0004015146?sid=102"
         },
         {
-          "keyword": "15일",
-          "headline": "서울시 캐릭터 애니 '나의 비밀친구 해치', 15일 넷플릭스 공개",
-          "url": "https://n.news.naver.com/mnews/article/001/0016495902?sid=102"
+          "keyword": "찾아",
+          "headline": "대입 묘수 찾아… 빼곡한 간절함",
+          "url": "https://n.news.naver.com/mnews/article/023/0004015143?sid=102"
         },
         {
-          "keyword": "서울시청",
-          "headline": "서울시청 지하에 '산타마을'…성탄·새해 전야 자정까지 개방",
-          "url": "https://n.news.naver.com/mnews/article/008/0005454539?sid=102"
+          "keyword": "경북",
+          "headline": "경북 울릉 '산사태 주의보' 발령…\"위험시 즉시 대피\"",
+          "url": "https://n.news.naver.com/mnews/article/055/0001410219?sid=102"
         },
         {
-          "keyword": "세계",
-          "headline": "서울 상암서 운전석 비운 자율주행택시 달린다…세계 3번째",
-          "url": "https://n.news.naver.com/mnews/article/001/0016495903?sid=102"
+          "keyword": "2026년",
+          "headline": "[오늘의 날씨] 2026년 12월 14일",
+          "url": "https://n.news.naver.com/mnews/article/023/0004015126?sid=102"
         },
         {
-          "keyword": "최고",
-          "headline": "쌍문동 26번지 일대 재개발…최고 35층 1087가구 공급",
-          "url": "https://n.news.naver.com/mnews/article/003/0014380013?sid=102"
+          "keyword": "날씨",
+          "headline": "[날씨] 강원 산지 최대 40cm 폭설‥남부·제주에 비",
+          "url": "https://n.news.naver.com/mnews/article/214/0001541843?sid=102"
         }
       ]
     },
@@ -119,53 +119,28 @@
       "items": [
         {
           "keyword": "AI",
-          "headline": "5000만 국민이 키운다…'모두의 AI' 성공 방정식",
-          "url": "https://n.news.naver.com/mnews/article/092/0002449341?sid=105"
+          "headline": "SKT, 고객취향 분석 AI 등 글로벌 학회서 성과",
+          "url": "https://n.news.naver.com/mnews/article/014/0005618405?sid=105"
         },
         {
-          "keyword": "공개",
-          "headline": "삼성전자, 국내 최대용량 키친핏 냉장고 CES서 공개",
-          "url": "https://n.news.naver.com/mnews/article/092/0002449337?sid=105"
+          "keyword": "모델",
+          "headline": "AI 새 모델 흥행 실패·돈줄 비상… 오픈AI ‘사면초가’",
+          "url": "https://n.news.naver.com/mnews/article/023/0004015104?sid=105"
         },
         {
-          "keyword": "SK하이닉스",
-          "headline": "LGU+, 6년 연속 지역사회공헌 인정 기관 선정",
-          "url": "https://n.news.naver.com/mnews/article/001/0016495838?sid=105"
+          "keyword": "글로벌",
+          "headline": "삼성전자, 16일부터 글로벌 전략회의",
+          "url": "https://n.news.naver.com/mnews/article/092/0002449365?sid=105"
         },
         {
-          "keyword": "인도",
-          "headline": "“LG TV로 5000개 넘는 아트 콘텐츠 즐긴다”",
-          "url": "https://n.news.naver.com/mnews/article/082/0001411509?sid=105"
+          "keyword": "해킹",
+          "headline": "美 주정부 전산망 AI 해킹… 메릴랜드주, 비상사태 선포",
+          "url": "https://n.news.naver.com/mnews/article/023/0004015113?sid=105"
         },
         {
-          "keyword": "삼성전자",
-          "headline": "SK하이닉스 HBM 점유율 44%로 하락…삼성전자 35%로 추격",
-          "url": "https://n.news.naver.com/mnews/article/031/0001083483?sid=105"
-        },
-        {
-          "keyword": "세계",
-          "headline": "세계 AI 석학도 지지한 '모두의 AI'…성공 열쇠는",
-          "url": "https://n.news.naver.com/mnews/article/092/0002449340?sid=105"
-        },
-        {
-          "keyword": "국내",
-          "headline": "질병청, 뎅기열 거점보건소 28곳으로 확대…국내 토착화 차단",
-          "url": "https://n.news.naver.com/mnews/article/030/0003496255?sid=105"
-        },
-        {
-          "keyword": "투자",
-          "headline": "[증시전망대] 오라클·마이크론 실적이 분수령…AI 투자·메모리 업황 시험대",
-          "url": "https://n.news.naver.com/mnews/article/029/0003064160?sid=105"
-        },
-        {
-          "keyword": "추가",
-          "headline": "LG전자, TV 아트 서비스에 인도 전통문화 컬렉션 추가",
-          "url": "https://n.news.naver.com/mnews/article/092/0002449338?sid=105"
-        },
-        {
-          "keyword": "추천",
-          "headline": "SKT '초개인화' AI 추천 기술, 국제학회서 잇단 성과",
-          "url": "https://n.news.naver.com/mnews/article/001/0016495834?sid=105"
+          "keyword": "출시",
+          "headline": "티오더, 도입 전 테이블오더 체험하는 ‘메뉴판 생성기’ 베타 출시",
+          "url": "https://n.news.naver.com/mnews/article/144/0001154760?sid=105"
         }
       ]
     },
@@ -174,54 +149,44 @@
       "cls": "life",
       "items": [
         {
-          "keyword": "현대차",
-          "headline": "수소 1회 충전으로 1469㎞ 달린 현대차 넥쏘…세계기록 세운 비결은",
-          "url": "https://n.news.naver.com/mnews/article/138/0002251912?sid=103"
+          "keyword": "최대",
+          "headline": "강원 산지 내일까지 최대 40㎝ 폭설",
+          "url": "https://n.news.naver.com/mnews/article/654/0000216837?sid=103"
         },
         {
-          "keyword": "강원",
-          "headline": "비 오는 일요일...강원 산간 모레까지 또 폭설",
-          "url": "https://n.news.naver.com/mnews/article/052/0002446047?sid=103"
+          "keyword": "운세",
+          "headline": "[오늘의 운세] 12월 14일",
+          "url": "https://n.news.naver.com/mnews/article/025/0003572195?sid=103"
         },
         {
-          "keyword": "겨울비",
-          "headline": "또 내리는 겨울비",
-          "url": "https://n.news.naver.com/mnews/article/421/0009341860?sid=103"
+          "keyword": "요리",
+          "headline": "“치매 부를라”… 의사가 ‘최악의 조리법’이라 꼽은 달걀 요리",
+          "url": "https://n.news.naver.com/mnews/article/346/0000120314?sid=103"
         },
         {
-          "keyword": "출시",
-          "headline": "그랜드 조선 제주, 예비 부모·신생아 가족 위한 객실 패키지 출시",
-          "url": "https://n.news.naver.com/mnews/article/008/0005454537?sid=103"
+          "keyword": "AI",
+          "headline": "“AI 시대, 질문·의심하는 힘은 古典서 나온다”",
+          "url": "https://n.news.naver.com/mnews/article/023/0004015135?sid=103"
         },
         {
-          "keyword": "제주",
-          "headline": "[날씨] 동해안·남부·제주 겨울비…강원 산지 밤부터 폭설",
-          "url": "https://n.news.naver.com/mnews/article/422/0000935758?sid=103"
+          "keyword": "내일",
+          "headline": "한국서화관, 기획초대전 ‘한국미술의 오늘과 내일’ 개최",
+          "url": "https://n.news.naver.com/mnews/article/087/0001237564?sid=103"
         },
         {
-          "keyword": "빼는",
-          "headline": "칼칼한 닭볶음탕은 어때?…살 빼는 데 도움 되는 5가지 음식 조합",
-          "url": "https://n.news.naver.com/mnews/article/296/0000108534?sid=103"
+          "keyword": "출판기념회",
+          "headline": "\"자신과 타협하지 않은 사람\" 박기동 시인 추모문집 출판기념회",
+          "url": "https://n.news.naver.com/mnews/article/654/0000216784?sid=103"
         },
         {
-          "keyword": "감량",
-          "headline": "“못 참을 때마다 마셨다”… ‘37kg 감량’ 풍자의 다이어트 비결",
-          "url": "https://n.news.naver.com/mnews/article/296/0000108533?sid=103"
+          "keyword": "마음",
+          "headline": "'감정 전하는 몸짓' 마임으로 마음을 물들이다",
+          "url": "https://n.news.naver.com/mnews/article/654/0000216771?sid=103"
         },
         {
-          "keyword": "만에",
-          "headline": "12월 첫 주 독감 입원환자 7년 만에 '최다'…65세 이상이 68.4%",
-          "url": "https://n.news.naver.com/mnews/article/584/0000040570?sid=103"
-        },
-        {
-          "keyword": "12월",
-          "headline": "[오늘의 운세] 2026년 12월 13일 띠별 운세",
-          "url": "https://n.news.naver.com/mnews/article/030/0003496250?sid=103"
-        },
-        {
-          "keyword": "출판계",
-          "headline": "가짜 번역가에 작가 몰래 AI 삽화까지…출판계 AI 윤리 도마 위",
-          "url": "https://n.news.naver.com/mnews/article/138/0002251913?sid=103"
+          "keyword": "감정",
+          "headline": "“외로운 적 없어, 스크루지 감정 표현 어려웠어요”",
+          "url": "https://n.news.naver.com/mnews/article/025/0003572162?sid=103"
         }
       ]
     },
@@ -230,49 +195,29 @@
       "cls": "world",
       "items": [
         {
-          "keyword": "시위대",
-          "headline": "새 정부에 반대하는 이스라엘 극우 시위대",
-          "url": "https://n.news.naver.com/mnews/article/003/0014380026?sid=104"
+          "keyword": "Soccer",
+          "headline": "Italy Serie A Soccer",
+          "url": "https://n.news.naver.com/mnews/article/077/0007267300?sid=104"
         },
         {
-          "keyword": "젠슨",
-          "headline": "너도나도 '젠슨 황'",
-          "url": "https://n.news.naver.com/mnews/article/003/0014380025?sid=104"
+          "keyword": "Britain",
+          "headline": "Britain Memorial March",
+          "url": "https://n.news.naver.com/mnews/article/077/0007267319?sid=104"
         },
         {
-          "keyword": "G20",
-          "headline": "G20 앞두고 플로리다 해변에 미사일 방어체계 배치",
-          "url": "https://n.news.naver.com/mnews/article/448/0000657058?sid=104"
+          "keyword": "TENNIS",
+          "headline": "ITALY TENNIS",
+          "url": "https://n.news.naver.com/mnews/article/091/0010393788?sid=104"
         },
         {
-          "keyword": "트럼프",
-          "headline": "[속보] 트럼프 “푸틴, G20 정상회의에 화상으로 참석”",
-          "url": "https://n.news.naver.com/mnews/article/005/0001890855?sid=104"
+          "keyword": "ITALY",
+          "headline": "ITALY SOCCER",
+          "url": "https://n.news.naver.com/mnews/article/091/0010393764?sid=104"
         },
         {
-          "keyword": "반정부",
-          "headline": "이스라엘 국기 흔드는 반정부 극우 시위대",
-          "url": "https://n.news.naver.com/mnews/article/003/0014380018?sid=104"
-        },
-        {
-          "keyword": "장관",
-          "headline": "극우파 반정부 시위 참여한 벤그비르 전 장관",
-          "url": "https://n.news.naver.com/mnews/article/003/0014380021?sid=104"
-        },
-        {
-          "keyword": "추가",
-          "headline": "\"신입 퇴사 막아라\"…'주가 급락' 엔비디아, 추가 주식보상",
-          "url": "https://n.news.naver.com/mnews/article/448/0000657065?sid=104"
-        },
-        {
-          "keyword": "정상",
-          "headline": "英·佛 정상, G20 참석하지만 트럼프 소유 리조트엔 안 묵어",
-          "url": "https://n.news.naver.com/mnews/article/366/0001211286?sid=104"
-        },
-        {
-          "keyword": "Hockey",
-          "headline": "Oilers Senators Hockey",
-          "url": "https://n.news.naver.com/mnews/article/077/0007266829?sid=104"
+          "keyword": "기업",
+          "headline": "밴스 \"세계화 시대 끝났다\"…기업에 이익 공유 촉구(종합)",
+          "url": "https://n.news.naver.com/mnews/article/001/0016496468?sid=104"
         }
       ]
     },
@@ -282,23 +227,23 @@
       "items": [
         {
           "keyword": "펄어비스",
+          "headline": "펄어비스, '검은사막 모바일' 15일 신규 클래스 '에이전트' 추가",
+          "url": "https://n.news.naver.com/mnews/article/092/0002449360"
+        },
+        {
+          "keyword": "공개",
+          "headline": "K게임, 글로벌 PC·콘솔 시장 공략 가속…TGA서 기대작 잇달아 공개",
+          "url": "https://n.news.naver.com/mnews/article/030/0003496326"
+        },
+        {
+          "keyword": "개최",
           "headline": "넥슨, 메이플스토리 겨울 쇼케이스 개최…최고 레벨 350으로 확장",
           "url": "https://n.news.naver.com/mnews/article/092/0002449316"
         },
         {
-          "keyword": "공개",
-          "headline": "펄어비스, '검은사막' 겨울 업데이트 공개…에이전트 각성·용 조련 도입",
-          "url": "https://n.news.naver.com/mnews/article/092/0002449317"
-        },
-        {
-          "keyword": "게임",
-          "headline": "[게임위드인] 칩플레이션 비집고 들어오는 클라우드 게임 대세 될까",
-          "url": "https://n.news.naver.com/mnews/article/001/0016495230"
-        },
-        {
-          "keyword": "개최",
-          "headline": "'메이플스토리' 유저 선택 담은 '셀렉션' 쇼케이스 개최...자유 전직 공개",
-          "url": "https://n.news.naver.com/mnews/article/236/0000258558"
+          "keyword": "최고",
+          "headline": "펄어비스 ‘붉은사막’, ‘더 게임 어워드 2026’서 ‘최고의 커뮤니티 지원’ 수상",
+          "url": "https://n.news.naver.com/mnews/article/109/0005652771"
         },
         {
           "keyword": "메이플스토리",
@@ -306,29 +251,14 @@
           "url": "https://n.news.naver.com/mnews/article/119/0003165734"
         },
         {
-          "keyword": "넥슨",
-          "headline": "넥슨, 생성형 AI 창작 플랫폼 '휙' 공개…게임·웹툰 제작 문턱 낮춘다",
-          "url": "https://n.news.naver.com/mnews/article/076/0004474596"
+          "keyword": "출시",
+          "headline": "킹크랩 잡는 협동 시뮬레이션, 바텀 피더스 스팀 출시",
+          "url": "https://n.news.naver.com/mnews/article/356/0000089074"
         },
         {
-          "keyword": "업데이트",
-          "headline": "좀비 생존부터 오픈월드 슈팅까지…TGA 수놓은 K게임 [오늘의 게임 업데이트]",
-          "url": "https://n.news.naver.com/mnews/article/011/0004692135"
-        },
-        {
-          "keyword": "만에",
-          "headline": "'붉은사막' 다음 캐시카우는…펄어비스, 잠든 '도깨비' 5년 만에 깨운다",
-          "url": "https://n.news.naver.com/mnews/article/003/0014379430"
-        },
-        {
-          "keyword": "될까",
-          "headline": "'최고 크리스마스 선물 될까?'…펄어비스 '칼페온 연회' 열고 '검은사막' 신규 각성 클래스 전격 공개",
-          "url": "https://n.news.naver.com/mnews/article/347/0000197025"
-        },
-        {
-          "keyword": "오픈월드",
-          "headline": "엔씨, 오픈월드 슈터 신작 '신더시티' 전투 영상 공개…내년 3월 글로벌 CBT",
-          "url": "https://n.news.naver.com/mnews/article/076/0004474631"
+          "keyword": "겨울",
+          "headline": "펄어비스, '검은사막' 겨울 업데이트 공개…에이전트 각성·용 조련 도입",
+          "url": "https://n.news.naver.com/mnews/article/092/0002449317"
         }
       ]
     }
