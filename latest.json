@@ -1,59 +1,59 @@
 {
-  "updatedAt": "2026-12-26 12:10",
+  "updatedAt": "2026-12-26 18:47",
   "categories": [
     {
       "name": "경제",
       "cls": "eco",
       "items": [
         {
+          "keyword": "이전",
+          "headline": "‘세종 이전’ 예보 노조, 공공기관 지방이전 공개토론회 요청",
+          "url": "https://n.news.naver.com/mnews/article/056/0012320730?sid=101"
+        },
+        {
+          "keyword": "공공기관",
+          "headline": "공공기관 대이동…세종 전세난·서울 공급 변수",
+          "url": "https://n.news.naver.com/mnews/article/422/0000939993?sid=101"
+        },
+        {
+          "keyword": "세종",
+          "headline": "李대통령 “국힘, 한은 이전 공약했는데 세종은 반대…왜 안되나”",
+          "url": "https://n.news.naver.com/mnews/article/011/0004696716?sid=101"
+        },
+        {
+          "keyword": "머니",
+          "headline": "[주末머니]중국이 배 더 만들면 'OO'은 웃는다",
+          "url": "https://n.news.naver.com/mnews/article/277/0005861130?sid=101"
+        },
+        {
           "keyword": "외국인",
-          "headline": "코스피, 외국인 비중 37%...지난 8개월 만에 최저",
-          "url": "https://n.news.naver.com/mnews/article/052/0002452072?sid=101"
+          "headline": "코스피 외국인 비중 8개월만 최저…'팔자' 지속",
+          "url": "https://n.news.naver.com/mnews/article/422/0000940000?sid=101"
         },
         {
-          "keyword": "연말",
-          "headline": "“할인할 때 먹거리 쟁여야죠” …영국의 씁쓸한 연말",
-          "url": "https://n.news.naver.com/mnews/article/018/0006431021?sid=101"
+          "keyword": "서울",
+          "headline": "전국 주유소 기름값 32주째 하락…서울 휘발유 1850원대",
+          "url": "https://n.news.naver.com/mnews/article/448/0000659857?sid=101"
         },
         {
-          "keyword": "인상",
-          "headline": "월가 “미 연준 내년 1월 금리 인상” 예상…한은에도 압박요인 될 듯",
-          "url": "https://n.news.naver.com/mnews/article/028/0002838539?sid=101"
+          "keyword": "대통령",
+          "headline": "한동훈 “李대통령, 이런 식이면 끌려 내려올 것”",
+          "url": "https://n.news.naver.com/mnews/article/243/0000107619?sid=101"
         },
         {
-          "keyword": "코스피",
-          "headline": "코스피 거래 연중 최저, 외국인 지분율도 8개월래 최저치",
-          "url": "https://n.news.naver.com/mnews/article/417/0001169236?sid=101"
+          "keyword": "사발렌카",
+          "headline": "수비하는 사발렌카",
+          "url": "https://n.news.naver.com/mnews/article/001/0016521019?sid=101"
         },
         {
-          "keyword": "최저",
-          "headline": "[내일날씨] 아침 최저 영하 16도 한파…전국 각지 눈·비",
-          "url": "https://n.news.naver.com/mnews/article/374/0000551411?sid=101"
+          "keyword": "지방이전",
+          "headline": "李, '지방이전' 입사 포기에…\"6명 대거 포기 아니라 나머지가 대거 출근하는 것\"",
+          "url": "https://n.news.naver.com/mnews/article/448/0000659855?sid=101"
         },
         {
-          "keyword": "원룸",
-          "headline": "원룸 오피스텔 거주자 57%, 배달음식 주문시 무료배달 이용",
-          "url": "https://n.news.naver.com/mnews/article/082/0001413531?sid=101"
-        },
-        {
-          "keyword": "삼성전자",
-          "headline": "삼성전자, 스마트빌딩 인증 최고 등급…KT&G, 가족친화기업 재인증",
-          "url": "https://n.news.naver.com/mnews/article/022/0004185989?sid=101"
-        },
-        {
-          "keyword": "국힘",
-          "headline": "李 “부부싸움 심해도 살림 부수진 말아야…국힘 필리버스터 중단 요청”",
-          "url": "https://n.news.naver.com/mnews/article/011/0004696676?sid=101"
-        },
-        {
-          "keyword": "고물가",
-          "headline": "“파티는 집에서, 회식은 점심에”…고물가가 바꾼 송년회 풍경",
-          "url": "https://n.news.naver.com/mnews/article/016/0002741780?sid=101"
-        },
-        {
-          "keyword": "만에",
-          "headline": "40살에 주식 시작해 7년 만에 16억…48세에 퇴사한 日공무원",
-          "url": "https://n.news.naver.com/mnews/article/018/0006431022?sid=101"
+          "keyword": "대거",
+          "headline": "연말 안 들리는 와인잔 소리…와이너리 대거 매물로 [주末머니]",
+          "url": "https://n.news.naver.com/mnews/article/277/0005861131?sid=101"
         }
       ]
     },
@@ -62,54 +62,54 @@
       "cls": "society",
       "items": [
         {
-          "keyword": "참변",
-          "headline": "성탄절 주택 화재…어린 삼남매 ‘참변’",
-          "url": "https://n.news.naver.com/mnews/article/056/0012320691?sid=102"
+          "keyword": "차량",
+          "headline": "안동서 차량 수리 위해 운행 중이던 시내버스 화재",
+          "url": "https://n.news.naver.com/mnews/article/422/0000939998?sid=102"
         },
         {
-          "keyword": "화재",
-          "headline": "포천 이불 공장서 화재…20여분 만에 초진",
-          "url": "https://n.news.naver.com/mnews/article/421/0009365533?sid=102"
+          "keyword": "서울",
+          "headline": "퍼렇게 질린 서울…“매서운 K추위”",
+          "url": "https://n.news.naver.com/mnews/article/449/0000372009?sid=102"
         },
         {
-          "keyword": "탄핵",
-          "headline": "중고생 4백여 명, 내일 ‘탄핵 반대’ 집회",
-          "url": "https://n.news.naver.com/mnews/article/056/0012320692?sid=102"
+          "keyword": "성탄절",
+          "headline": "성탄절 밤 사고 내고 사라진 운전자…차주는 현직 경찰",
+          "url": "https://n.news.naver.com/mnews/article/008/0005460383?sid=102"
         },
         {
-          "keyword": "중고생",
-          "headline": "주말에도 학생총회…중고생 400여 명 교복 행진 예고",
-          "url": "https://n.news.naver.com/mnews/article/437/0000527467?sid=102"
+          "keyword": "경찰",
+          "headline": "울릉군 20대 신규 공무원 숨진 채 발견…경찰, 조사 중",
+          "url": "https://n.news.naver.com/mnews/article/666/0000138267?sid=102"
         },
         {
-          "keyword": "만에",
-          "headline": "시흥 고무 공장에서 불...1시간 20분 만에 초진",
-          "url": "https://n.news.naver.com/mnews/article/052/0002452087?sid=102"
+          "keyword": "장관",
+          "headline": "[포토] 아이들에게 선물 나눠주는 강유정 장관",
+          "url": "https://n.news.naver.com/mnews/article/030/0003500891?sid=102"
+        },
+        {
+          "keyword": "참사",
+          "headline": "무안공항 참사 유족의 거리행진",
+          "url": "https://n.news.naver.com/mnews/article/421/0009365724?sid=102"
         },
         {
           "keyword": "한파",
-          "headline": "서울 체감 -20도 '최강 한파'‥서해안 '대설'",
-          "url": "https://n.news.naver.com/mnews/article/214/0001544535?sid=102"
+          "headline": "이 한파에 학생 총회…내일은 중고생 여의도로",
+          "url": "https://n.news.naver.com/mnews/article/449/0000371999?sid=102"
         },
         {
-          "keyword": "영하",
-          "headline": "충남·전라·제주 많은 눈…내일 아침 영하 16도 한파",
-          "url": "https://n.news.naver.com/mnews/article/056/0012320689?sid=102"
+          "keyword": "탄핵",
+          "headline": "도보 투쟁 장동혁 '대법원장 탄핵 규탄'",
+          "url": "https://n.news.naver.com/mnews/article/421/0009365736?sid=102"
         },
         {
-          "keyword": "사고",
-          "headline": "음주·무면허 사고 뒤 소주 한 병 더 '술타기' 30대 징역형 집행유예",
-          "url": "https://n.news.naver.com/mnews/article/310/0000143000?sid=102"
+          "keyword": "장동혁",
+          "headline": "인사나누는 장동혁 대표",
+          "url": "https://n.news.naver.com/mnews/article/421/0009365738?sid=102"
         },
         {
-          "keyword": "학생총회",
-          "headline": "제주대 학생총회 파행 후폭풍…총학생회장 탄핵안 발의·직무정지",
-          "url": "https://n.news.naver.com/mnews/article/421/0009365531?sid=102"
-        },
-        {
-          "keyword": "주말",
-          "headline": "서울 체감 -20도 최강 추위…주말 내내 '강추위' 이어져",
-          "url": "https://n.news.naver.com/mnews/article/437/0000527465?sid=102"
+          "keyword": "중고생",
+          "headline": "안민석 “중고생까지 거리 나설 상황인데”…교육부 장관 공백 지적",
+          "url": "https://n.news.naver.com/mnews/article/666/0000138268?sid=102"
         }
       ]
     },
@@ -119,53 +119,53 @@
       "items": [
         {
           "keyword": "AI",
-          "headline": "꼬리에 꼬리를 무는 AI 민원전화…경주시, 대응 기준 마련",
-          "url": "https://n.news.naver.com/mnews/article/001/0016520758?sid=105"
+          "headline": "美 AI로 얼굴까지 훔치는 北 해커들",
+          "url": "https://n.news.naver.com/mnews/article/243/0000107618?sid=105"
         },
         {
-          "keyword": "대통령",
-          "headline": "李대통령, 연일 ‘모두아이’ 힘싣기",
-          "url": "https://n.news.naver.com/mnews/article/243/0000107612?sid=105"
+          "keyword": "유출",
+          "headline": "네이버클라우드도 뚫렸다…공공기관 관리자 정보 유출",
+          "url": "https://n.news.naver.com/mnews/article/417/0001169250?sid=105"
         },
         {
-          "keyword": "대응",
+          "keyword": "권고",
+          "headline": "환자 반박에 의료 권고 뒤집는 AI…안전하지 않은 조언 내놔",
+          "url": "https://n.news.naver.com/mnews/article/022/0004186025?sid=105"
+        },
+        {
+          "keyword": "환자",
+          "headline": "유방암 검진 꾸준히 받은 환자, 안 받은 여성보다 사망 위험↓",
+          "url": "https://n.news.naver.com/mnews/article/022/0004186023?sid=105"
+        },
+        {
+          "keyword": "전국",
+          "headline": "교육부, 전국 대학에 '해외 IP 제한' 긴급 보안권고",
+          "url": "https://n.news.naver.com/mnews/article/001/0016521006?sid=105"
+        },
+        {
+          "keyword": "해킹",
           "headline": "일본 정부, 해킹 대응 화이트해커 집단 'WISH' 창설",
           "url": "https://n.news.naver.com/mnews/article/092/0002450965?sid=105"
         },
         {
-          "keyword": "해킹",
-          "headline": "금융권 연쇄 해킹에…유럽도 미국도 '속수무책'",
-          "url": "https://n.news.naver.com/mnews/article/422/0000939845?sid=105"
+          "keyword": "SNS",
+          "headline": "네이버 씽스북, 타인 일상 소비하는 SNS 대신 ‘퍼스널 뮤지엄’으로",
+          "url": "https://n.news.naver.com/mnews/article/011/0004696699?sid=105"
         },
         {
-          "keyword": "유출",
-          "headline": "네이버클라우드 공공기관 서비스 해킹…관리자 정보 유출",
-          "url": "https://n.news.naver.com/mnews/article/421/0009365443?sid=105"
+          "keyword": "꾸준히",
+          "headline": "50대 중반 마라톤 시작해 70대 세계 1위 비결? “지겹도록 꾸준히”[양종구의 100세 시대 건강법]",
+          "url": "https://n.news.naver.com/mnews/article/020/0003772622?sid=105"
         },
         {
-          "keyword": "시대",
-          "headline": "양자컴퓨터 시대, 새로운 방패가 된 암호 기술 ‘PQC’ [빛이 나는 비즈]",
-          "url": "https://n.news.naver.com/mnews/article/011/0004696659?sid=105"
+          "keyword": "사망",
+          "headline": "\"'좋아요♥' 받으려다 142명 다치고 45명 사망\"…SNS 챌린지에 경고",
+          "url": "https://n.news.naver.com/mnews/article/277/0005861101?sid=105"
         },
         {
-          "keyword": "기술",
-          "headline": "\"美 칩통제법, 中과 기술 격차 2개월 더 벌릴 것\"",
-          "url": "https://n.news.naver.com/mnews/article/422/0000939893?sid=105"
-        },
-        {
-          "keyword": "추가",
-          "headline": "삼성전기, 유리기판 합작사 '글라셈' 상표 추가 출원",
-          "url": "https://n.news.naver.com/mnews/article/092/0002450964?sid=105"
-        },
-        {
-          "keyword": "삼성전기",
-          "headline": "질주하는 삼성전기, 반등하는 LG이노텍…AI 수요에 전망 '맑음'",
-          "url": "https://n.news.naver.com/mnews/article/138/0002253367?sid=105"
-        },
-        {
-          "keyword": "일자리",
-          "headline": "고용증가율 34% 껑충… NNT, 일자리 창출 우수기업 선정",
-          "url": "https://n.news.naver.com/mnews/article/011/0004696668?sid=105"
+          "keyword": "자막뉴스",
+          "headline": "분명 기억했는데 왜 헷갈릴까...기억력 향상의 '숨은 열쇠' [자막뉴스]",
+          "url": "https://n.news.naver.com/mnews/article/052/0002452139?sid=105"
         }
       ]
     },
@@ -174,54 +174,54 @@
       "cls": "life",
       "items": [
         {
-          "keyword": "서울",
-          "headline": "송파구 등 서울 동남권 한파주의보 해제",
-          "url": "https://n.news.naver.com/mnews/article/001/0016520851?sid=103"
-        },
-        {
-          "keyword": "날씨",
-          "headline": "[뉴스12 날씨] 주말 아침 한파 기승…서해안 많은 눈",
-          "url": "https://n.news.naver.com/mnews/article/056/0012320690?sid=103"
+          "keyword": "수도권",
+          "headline": "일요일 영하 16도 강추위…오후부터 전국 눈·비",
+          "url": "https://n.news.naver.com/mnews/article/654/0000219119?sid=103"
         },
         {
           "keyword": "한파",
-          "headline": "크리스마스 연휴에 몰아치는 한파",
-          "url": "https://n.news.naver.com/mnews/article/003/0014407281?sid=103"
+          "headline": "'최강 한파' 속 내일 수도권 등 전국 곳곳 눈",
+          "url": "https://n.news.naver.com/mnews/article/052/0002452183?sid=103"
         },
         {
-          "keyword": "토요일",
-          "headline": "토요일 아침 최저 -16도 '강추위'…체감온도 더 낮아[날씨]",
-          "url": "https://n.news.naver.com/mnews/article/277/0005861057?sid=103"
+          "keyword": "강풍",
+          "headline": "강풍에 대설·한파까지…제주서 잇단 피해 신고(종합)",
+          "url": "https://n.news.naver.com/mnews/article/001/0016521048?sid=103"
         },
         {
-          "keyword": "폭설",
-          "headline": "최강 한파에 서울 -12.9도…호남·제주 폭설",
-          "url": "https://n.news.naver.com/mnews/article/422/0000939908?sid=103"
+          "keyword": "날씨",
+          "headline": "성탄절 연휴, 추위에 눈까지?…서해안 눈 집중[날씨]",
+          "url": "https://n.news.naver.com/mnews/article/449/0000371972?sid=103"
         },
         {
-          "keyword": "연휴",
-          "headline": "성탄절 연휴 덮친 최강 한파[뉴시스Pic]",
-          "url": "https://n.news.naver.com/mnews/article/003/0014407284?sid=103"
+          "keyword": "전국",
+          "headline": "[뉴스5 날씨] 주말, 한파 절정…내일 오후부턴 전국 대부분 눈",
+          "url": "https://n.news.naver.com/mnews/article/056/0012320721?sid=103"
         },
         {
-          "keyword": "보니",
-          "headline": "올해도 일본, 내년엔 짧게 자주…한국인 해외여행 결산 보니",
-          "url": "https://n.news.naver.com/mnews/article/009/0005782915?sid=103"
+          "keyword": "차량",
+          "headline": "안동서 차량 수리 위해 이동 중 시내버스 전소…인명피해 없어",
+          "url": "https://n.news.naver.com/mnews/article/422/0000939982?sid=103"
         },
         {
-          "keyword": "환자",
-          "headline": "부산 온병원 누가교회 성탄 감사예배..\"환자 위로\"",
-          "url": "https://n.news.naver.com/mnews/article/014/0005624767?sid=103"
+          "keyword": "하루",
+          "headline": "'얼음장 추위' 하루 더… 밤새 호남·제주 폭설, 수도권도 최대 7㎝ 눈",
+          "url": "https://n.news.naver.com/mnews/article/469/0000973708?sid=103"
         },
         {
-          "keyword": "역사",
-          "headline": "마지막 비행·운행 ‘역사 속으로’… 작별 인사 나누며 ‘기억 속으로’ [김동환의 김기자와 만납시다]",
-          "url": "https://n.news.naver.com/mnews/article/022/0004185992?sid=103"
+          "keyword": "이혜진",
+          "headline": "‘비틀쥬스’ 김준수 첫 주연상 품을까…뮤지컬어워즈,  별들의 전쟁[이혜진의 온스테이지]",
+          "url": "https://n.news.naver.com/mnews/article/011/0004696719?sid=103"
         },
         {
-          "keyword": "완전",
-          "headline": "“2021년 다이어리 버리지 말걸” 2027년 달력과 완전 똑같아…이런 이유였네",
-          "url": "https://n.news.naver.com/mnews/article/032/0003491358?sid=103"
+          "keyword": "만에",
+          "headline": "인도인들이 수영하자 3시간 만에 물 색깔이 변했다?…영상의 진실",
+          "url": "https://n.news.naver.com/mnews/article/033/0000054357?sid=103"
+        },
+        {
+          "keyword": "밤새",
+          "headline": "밤새 꿈 꿨는데…오히려 잘 잔 거라고?",
+          "url": "https://n.news.naver.com/mnews/article/584/0000040743?sid=103"
         }
       ]
     },
@@ -230,54 +230,54 @@
       "cls": "world",
       "items": [
         {
-          "keyword": "성탄",
-          "headline": "성탄 미사서 AI 위험성 또 경고‥전쟁도 비판",
-          "url": "https://n.news.naver.com/mnews/article/214/0001544541?sid=104"
+          "keyword": "총리",
+          "headline": "태국 총리, 캄보디아 국경 재개방설 직접 일축",
+          "url": "https://n.news.naver.com/mnews/article/047/0002540784?sid=104"
         },
         {
-          "keyword": "서해",
-          "headline": "서해에 UFO가?...미 국방부 자료서 ‘이상 현상' 소개",
-          "url": "https://n.news.naver.com/mnews/article/057/0001984268?sid=104"
+          "keyword": "가상화폐",
+          "headline": "클로드·챗GPT로 얼굴 바꿔 영상통화…北해커, 가상화폐 훔쳤다",
+          "url": "https://n.news.naver.com/mnews/article/025/0003575323?sid=104"
         },
         {
-          "keyword": "성탄절",
-          "headline": "러시아, 성탄절 48시간 휴전 끝나자마자 키이우 미사일 공격",
-          "url": "https://n.news.naver.com/mnews/article/056/0012320667?sid=104"
+          "keyword": "챗GPT",
+          "headline": "\"北 해커, 해킹에 클로드·챗GPT 사용\"",
+          "url": "https://n.news.naver.com/mnews/article/448/0000659850?sid=104"
         },
         {
-          "keyword": "러시아",
-          "headline": "사냥꾼들 우크라로 떠난 사이…날뛰는 러시아 불곰들",
-          "url": "https://n.news.naver.com/mnews/article/057/0001984272?sid=104"
+          "keyword": "AI",
+          "headline": "AI 학습에 ‘성우 목소리’ 쓰겠다는 넷플릭스…독일서 보이콧",
+          "url": "https://n.news.naver.com/mnews/article/028/0002838633?sid=104"
         },
         {
-          "keyword": "AUSTRALIA",
-          "headline": "AUSTRALIA CRICKET",
-          "url": "https://n.news.naver.com/mnews/article/091/0010401818?sid=104"
+          "keyword": "중국",
+          "headline": "미, 사이버 전력 중국 억제에 집중…동맹국 부담 확대",
+          "url": "https://n.news.naver.com/mnews/article/056/0012320640?sid=104"
         },
         {
-          "keyword": "트럼프",
-          "headline": "트럼프 \"반도체 수출통제법안에 서명할 것\"…미중 갈등 재점화",
-          "url": "https://n.news.naver.com/mnews/article/437/0000527466?sid=104"
+          "keyword": "사망",
+          "headline": "브라질 노인요양시설서 화재…사망 13명·부상 7명",
+          "url": "https://n.news.naver.com/mnews/article/055/0001413276?sid=104"
         },
         {
-          "keyword": "Basketball",
-          "headline": "Nuggets Warriors Basketball",
-          "url": "https://n.news.naver.com/mnews/article/077/0007277484?sid=104"
+          "keyword": "공격",
+          "headline": "차드서 보코하람 공격에 군인 56명 사망·145명 부상",
+          "url": "https://n.news.naver.com/mnews/article/422/0000939990?sid=104"
         },
         {
-          "keyword": "연설서",
-          "headline": "찰스 영국왕, 성탄절 연설서 인공지능 위험 경고하며 '인간애' 강조",
-          "url": "https://n.news.naver.com/mnews/article/214/0001544537?sid=104"
+          "keyword": "습격",
+          "headline": "사냥꾼 전쟁터로 떠나자…러시아 불곰의 습격 시작됐다",
+          "url": "https://n.news.naver.com/mnews/article/015/0005369985?sid=104"
         },
         {
-          "keyword": "전쟁",
-          "headline": "우크라 전쟁에 사냥꾼 투입 후 러시아서 곰 습격 급증‥푸틴 \"조치 중\"",
-          "url": "https://n.news.naver.com/mnews/article/214/0001544534?sid=104"
+          "keyword": "보도",
+          "headline": "무장세력 보도 놓고 갈등…파키스탄, 알자지라 지국 폐쇄",
+          "url": "https://n.news.naver.com/mnews/article/003/0014407498?sid=104"
         },
         {
-          "keyword": "미사일",
-          "headline": "러, 성탄 휴전 종료 1시간 만에 키이우 미사일 공격",
-          "url": "https://n.news.naver.com/mnews/article/422/0000939911?sid=104"
+          "keyword": "반발",
+          "headline": "샌드위치 하나에 3만원?…美 공항서 \"차라리 굶겠다\" 여행객들 반발",
+          "url": "https://n.news.naver.com/mnews/article/003/0014407497?sid=104"
         }
       ]
     },
@@ -287,13 +287,8 @@
       "items": [
         {
           "keyword": "게임",
-          "headline": "크리스마스 연휴 뭐 할까…스팀서 할인하는 국산 게임 5선",
-          "url": "https://n.news.naver.com/mnews/article/092/0002450949"
-        },
-        {
-          "keyword": "엔씨",
-          "headline": "크리스마스엔 게임 속 선물도 쏟아진다…넥슨 20종·엔씨 9종 이벤트",
-          "url": "https://n.news.naver.com/mnews/article/421/0009364845"
+          "headline": "한강부터 남산까지…K-게임에 뜬 '한국'",
+          "url": "https://n.news.naver.com/mnews/article/648/0000053806"
         },
         {
           "keyword": "공개",
@@ -301,9 +296,29 @@
           "url": "https://n.news.naver.com/mnews/article/356/0000089714"
         },
         {
+          "keyword": "K게임",
+          "headline": "[게임위드인] 신작 쏟아지는 2027년, K게임 전환점 될까",
+          "url": "https://n.news.naver.com/mnews/article/001/0016520840"
+        },
+        {
+          "keyword": "신작",
+          "headline": "게임 신작 16만개 시대…원스토어, AI 제작부터 출시까지 잇는다",
+          "url": "https://n.news.naver.com/mnews/article/396/0000764734"
+        },
+        {
+          "keyword": "엔씨",
+          "headline": "크리스마스엔 게임 속 선물도 쏟아진다…넥슨 20종·엔씨 9종 이벤트",
+          "url": "https://n.news.naver.com/mnews/article/421/0009364845"
+        },
+        {
           "keyword": "기부",
           "headline": "나민애 서울대 교수·겜툰, 푸르메재단 넥슨어린이재활병원에 1000만원 및 도서 기부",
           "url": "https://n.news.naver.com/mnews/article/076/0004478357"
+        },
+        {
+          "keyword": "크리스마스",
+          "headline": "크리스마스 연휴 뭐 할까…스팀서 할인하는 국산 게임 5선",
+          "url": "https://n.news.naver.com/mnews/article/092/0002450949"
         },
         {
           "keyword": "카카오게임즈",
@@ -311,14 +326,9 @@
           "url": "https://n.news.naver.com/mnews/article/092/0002450941"
         },
         {
-          "keyword": "크리스마스",
+          "keyword": "선물",
           "headline": "카카오게임즈, '도깨비의세계' 이용자와 5000만원 기부…취약계층 아동 374명에 크리스마스 선물",
           "url": "https://n.news.naver.com/mnews/article/076/0004478356"
-        },
-        {
-          "keyword": "스팀서",
-          "headline": "레고 인크레더블, 스팀서 할인 도중 돌연 판매 중단",
-          "url": "https://n.news.naver.com/mnews/article/356/0000089696"
         }
       ]
     }
